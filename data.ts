@@ -228,6 +228,7 @@ export const filters = {
     "Absolute Control 3-year",
     "Absolute Control 3-year (LA)",
     "Absolute Control 3-year (LA) + Intel Connectivity Performance Suite",
+    "Absolute Control 3-year (LA) + Lenovo AI Now",
     "Absolute Home & Office Basic 1-year",
     "Absolute Home & Office Basic 1-year + Bufferzone Standard 1-year",
     "Absolute Home & Office Basic 1-year + Intel Connectivity Performance Suite",
@@ -499,6 +500,7 @@ export const filters = {
     "Aluminium + 2.5D Glass (top), Aluminium (bottom)",
     "Aluminium + Forged Carbon (top), Aluminium (bottom)",
     "CFRP (top), Aluminium (bottom)",
+    "CFRP (top), Magnesium (Bottom)",
     "CFRP (top), Magnesium (bottom)",
     "Carbon Fiber (top), Aluminium (bottom)",
     "Carbon Fiber (top), Magnesium (bottom)",
@@ -1351,6 +1353,7 @@ export const filters = {
     "Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering",
     "Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-5600 offering",
     "Up to 24GB DDR5-4800 offering",
+    "Up to 32GB DDR4-2666",
     "Up to 32GB DDR4-2666 offering",
     "Up to 32GB DDR4-3200",
     "Up to 32GB DDR5-4800",
@@ -1678,6 +1681,7 @@ export const filters = {
     "Camera privacy shutter (camera models)",
     "Camera privacy shutter (camera models) | Computer Vision-based User Presence Sensing on Image Signal Processor (ISP)",
     "Camera privacy shutter (camera models) | Glance by Mirametrix",
+    "Camera privacy shutter (camera models) | Ultrasonic Human Presence Detection",
     "Camera privacy shutter (camera models) | Ultrasonic Human Presence Detection (IR camera models) | Windows Hello IR Camera",
     "Camera privacy shutter (camera models) | Ultrasonic Human Presence Detection (IR camera models) | Windows Hello IR Camera | Glance by Mirametrix",
     "Camera privacy shutter (camera models) | Ultrasonic Human Presence Detection (IR camera models) | Windows Hello IR Camera | Privacy Guard with Privacy Alert (models with ThinkPad Privacy Guard display)",
@@ -1968,7 +1972,8 @@ export const filters = {
     "Snapdragon X2 Plus X2P-42-100, 6C, Max Turbo up to 4.0GHz (single-core) / 4.0GHz (multi-core), 22MB"
   ],
   "RAID Preset": [
-    "RAID 0"
+    "RAID 0",
+    "RAID 1"
   ],
   "SIM Card": [
     "No physical SIM card included"
@@ -2070,6 +2075,7 @@ export const filters = {
     "2x 1TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
     "2x 2TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
     "2x 4TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
+    "2x 512GB SSD M.2 2280 PCIe 4.0x4 NVMe Opal 2.0",
     "32GB eMMC 5.1",
     "3x 1TB SSD M.2 2280 PCIe 4.0x4 NVMe Opal 2.0",
     "3x 4TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
