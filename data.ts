@@ -718,7 +718,6 @@ export const filters = {
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 100% sRGB, 120Hz",
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 100% sRGB, 60Hz, Low Power",
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 45% NTSC",
-    "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 45% NTSC, 120Hz, Touch",
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 45% NTSC, 3M Dual Brightness Enhancement Film",
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 45% NTSC, 60Hz",
     "14\" WUXGA (1920x1200) IPS 400nits Anti-glare, 45% NTSC, 60Hz, DBEF5",
@@ -1741,8 +1740,8 @@ export const filters = {
     "Lenovo Yoga Pen Gen 2 with Case (Luna Grey)",
     "Lenovo Yoga Pen Gen 2 with Case (Seashell)",
     "Lenovo Yoga Pen Gen 2 with Case (Tidal Teal)",
-    "Pen Upgradable (Purchase Separately)",
-    "Pen not supported"
+    "Lenovo Yoga Pen Gen 3 with Case (Seashell)",
+    "Pen Upgradable (Purchase Separately)"
   ],
   "Physical Locks": [
     "Kensington Nano",
