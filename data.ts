@@ -2152,7 +2152,7 @@ export const filters = {
     "Anodizing sandblasting (top), painting (bottom)",
     "Anodizing sandblasting (top), texture (bottom)",
     "Anodizing sandblasting FIFA Edition",
-    "Anodizing sandblasting FIFA Edition (top), Anodizing sandblasting (bottom)",
+    "Anodizing sandblasting FIFA Edition (top), anodizing sandblasting (bottom)",
     "Forged carbon (soft painted)",
     "IMR (In-Mold Decoration by Roller)",
     "IMR (In-Mold Decoration by Roller, top), texture (bottom)",
