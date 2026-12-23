@@ -139,8 +139,6 @@ export const filters = {
     "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Mouse (Seashell) + Lenovo Yoga Tote Sleeve 14\" (Seashell)",
     "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Pro Mouse (Tidal Teal)",
     "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Pro Mouse (Tidal Teal) + Lenovo USB-C 4-in-1 Hub Gen 2",
-    "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Slim Mouse (Luna Grey)",
-    "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Slim Mouse (Luna Grey) + Lenovo Yoga 14\" Sleeve (Luna Grey)",
     "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Slim Mouse (Tidal Teal)",
     "Lenovo TWS YOGA PC Edition (Tidal Teal) + Yoga Slim Mouse (Tidal Teal) + Lenovo USB-C 4-in-1 Hub Gen 2",
     "Lenovo USB-A Wired Stereo Headset Gen 2 (Plastic Free)",
