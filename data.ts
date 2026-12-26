@@ -279,6 +279,7 @@ export const filters = {
     "Lenovo AI Now + ThinkShield Control 1-year powered by SentinelOne",
     "Lenovo AI Now + ThinkShield Pro (SentinelOne, Sepio, Cigent) 1-year",
     "Lenovo AI Now + ThinkShield Remote Supervisor Password 3-year",
+    "Lenovo AI Now + ThinkShield Secure PC 1-year",
     "McAfee+ Premium 36-month + Office Trial",
     "Microsoft 365 Basic + Office Home & Business 2021",
     "Microsoft 365 Basic + Office Home & Business 2024",
