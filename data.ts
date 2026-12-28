@@ -776,6 +776,7 @@ export const filters = {
     "15.3\" WQXGA (2560x1600) IPS 400nits Anti-glare, 100% sRGB, 180Hz, FreeSync, G-SYNC, Low Blue Light",
     "15.3\" WQXGA (2560x1600) IPS 400nits Anti-glare, 100% sRGB, 180Hz, G-SYNC, Low Blue Light",
     "15.3\" WQXGA (2560x1600) OLED 1000nits (peak) / 500nits (typical) Glossy, 100% DCI-P3, 165Hz, G-SYNC, DisplayHDR True Black 1000",
+    "15.3\" WQXGA (2560x1600) OLED 1000nits (peak) / 500nits (typical) Glossy, 100% DCI-P3, 240Hz, G-SYNC, DisplayHDR True Black 1000",
     "15.3\" WQXGA (2560x1600) OLED 1100nits (peak) / 500nits (typical) Glossy, 100% DCI-P3, 165Hz, G-SYNC, FreeSync, DisplayHDR True Black 1000",
     "15.3\" WQXGA (2560x1600) OLED 500nits Glossy, 100% DCI-P3, 165Hz, DisplayHDR True Black 1000",
     "15.3\" WUXGA (1920x1200) IPS 300nits Anti-glare, 100% sRGB, 165Hz VRR, Dolby Vision",
