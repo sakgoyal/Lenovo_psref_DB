@@ -1356,6 +1356,7 @@ export const filters = {
     "Up to 64GB DDR5-5600 offering",
     "Up to 64GB DDR5-6400 offering",
     "Up to 64GB LPCAMM2 LPDDR5X-7467",
+    "Up to 8GB DDR4-2666 offering",
     "Up to 96GB (1x 96GB LPCAMM2), upgradable",
     "Up to 96GB (2x 48GB DDR5 CSODIMM)",
     "Up to 96GB (2x 48GB DDR5 SODIMM)",
