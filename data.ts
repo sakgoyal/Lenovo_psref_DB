@@ -1710,6 +1710,7 @@ export const filters = {
     "Lenovo Pen Gen 2 (Cosmic Blue)",
     "Lenovo Pen Gen 2 (Luna Grey)",
     "Lenovo Pen Gen 3 (Lowkey Grey)",
+    "Lenovo Pen Gen 3 (Moody Blue)",
     "Lenovo Slim Pen 2",
     "Lenovo USI Pen 2",
     "Lenovo USI Pen 2 (Garaged)",
