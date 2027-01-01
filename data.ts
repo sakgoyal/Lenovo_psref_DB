@@ -2063,6 +2063,7 @@ export const filters = {
     "2x 1TB SSD M.2 2280 PCIe 4.0x4 NVMe",
     "2x 1TB SSD M.2 2280 PCIe 4.0x4 NVMe Opal 2.0",
     "2x 1TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
+    "2x 2TB SSD M.2 2242 PCIe 5.0x4 NVMe",
     "2x 2TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
     "2x 4TB SSD M.2 2280 PCIe 5.0x4 Performance NVMe Opal 2.0",
     "2x 512GB SSD M.2 2280 PCIe 4.0x4 NVMe Opal 2.0",
