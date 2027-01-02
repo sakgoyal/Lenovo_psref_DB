@@ -1723,6 +1723,7 @@ export const filters = {
     "Lenovo Yoga Pen (Seashell)",
     "Lenovo Yoga Pen (Tidal Teal)",
     "Lenovo Yoga Pen + Lenovo Garaged Pen",
+    "Lenovo Yoga Pen 3",
     "Lenovo Yoga Pen Gen 2 (Luna Grey)",
     "Lenovo Yoga Pen Gen 2 (Seashell)",
     "Lenovo Yoga Pen Gen 2 with Case (Cosmic Blue)",
